@@ -19,10 +19,10 @@ def sum_digits(number: int) -> int:
     """
     if not isinstance(number, int):
         raise TypeError("The input must be an integer!")
-    
+
     if number < 0:
         raise ValueError("The number must be >=0!")
-    
+
     result = 0
     while number:
         result += number%10
